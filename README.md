@@ -27,7 +27,7 @@ GPT Image 好玩又能用的开源玩法合集。从动态表情包、电影海�
 ## 👋 找到我
 
 - X：[Vane AI Lab](https://x.com/VaneAILab) — 分享 AI 工具、创作玩法和实践过程。
-- 抖音：[韦恩 Vane](https://www.douyin.com/user/MS4wLjABAAAAPb7wv6VAhtZ0hWG4cMbpa1h55auUIMut4rQIcFqFoy5c0ut3uuq2AluypYLTypVa?from_tab_name=main)
-- 小红书：[韦恩 Vane](https://www.xiaohongshu.com/user/profile/677b764d0000000018015aba?xsec_token=ABaYiN-Dnhi76tKMRovPwBBVpAhWx81VxuldkJrh6B3U4%3D&xsec_source=pc_search)
+- 抖音：[韦恩 Vane](https://www.douyin.com/user/MS4wLjABAAAAPb7wv6VAhtZ0hWG4cMbpa1h55auUIMut4rQIcFqFoy5c0ut3uuq2AluypYLTypVa?from_tab_name=main) — 分享 AI 工具实操和创意短视频。
+- 小红书：[韦恩 Vane](https://www.xiaohongshu.com/user/profile/677b764d0000000018015aba?xsec_token=ABaYiN-Dnhi76tKMRovPwBBVpAhWx81VxuldkJrh6B3U4%3D&xsec_source=pc_search) — 分享 AI 创作灵感和图文教程。
 
 如果这些项目对你有帮助，欢迎体验、交流，也欢迎给喜欢的项目点一颗 ⭐️
