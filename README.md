@@ -14,13 +14,9 @@
 
 GPT Image 好玩又能用的开源玩法合集。从动态表情包、电影海报，到红包封面和小红书图文，把一个个想法变成可以跟着玩的生图 Skill。
 
-### 🎬 [产品视频脚本与分镜](https://github.com/VaneAi888/vane-product-video-script)
+### 🧊 [Dinggao UI · 定稿](https://github.com/VaneAi888/dinggao-ui)
 
-把零散的产品资料整理成视频创意、脚本和可执行的分镜，适合产品宣传片和商业短视频策划。
-
-### 🎙️ [不露脸知识视频制作](https://github.com/VaneAi888/vane-faceless-koubo-skill)
-
-整理了一个人配合 AI 制作知识视频的流程、模板和示例，适合想尝试视频创作的朋友。
+设计师定稿的 UI 与交互动效组件，开源 12 个单文件组件，配有动态预览，适合直接体验或结合 AI 编程工具使用。
 
 ---
 
